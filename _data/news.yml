@@ -4,6 +4,9 @@
 # - date: 2026-06-15
 #   text: Paper accepted to <a href="https://example.com">VENUE 2026</a>!
 
+- date: 2026-12-29
+  text: <a href="/jeva/">JEVA</a> has been accepted to <strong>ICLR 2027</strong>!
+
 - date: 2026-10-14
   text: <a href="/jeva/">JEVA</a>, a latent-action world model that learns mostly from action-free data, is out (<a href="/jeva/static/jeva.pdf">paper</a>).
 

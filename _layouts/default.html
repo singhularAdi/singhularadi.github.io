@@ -118,7 +118,8 @@
           <div class="pub-body">
             <h3><a href="{{ post.website | default: post.arxiv | default: post.paper }}">{{ post.title }}</a></h3>
             <p class="authors">{{ post.authors | replace: site.name, '<strong>Aditya Pratap Singh</strong>' }}</p>
-            <p class="venue"><em>{{ post.venue }}</em>, {{ post.date | date: "%Y" }}</p>
+            {% assign pub_year = post.date | date: "%Y" %}
+            <p class="venue"><em>{{ post.venue }}</em>, {{ post.year | default: pub_year }}</p>
             <p class="pub-links">
               {% if post.arxiv %}<a href="{{ post.arxiv }}">arXiv</a>{% endif %}
               {% if post.paper %}<a href="{{ post.paper }}">paper</a>{% endif %}
